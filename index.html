@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Carta para tu mamá en el cielo</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Georgia', serif;
+      background: linear-gradient(to bottom, #1e3c72, #2a5298);
+      color: #fff;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-attachment: fixed;
+      overflow-x: hidden;
+    }
+
+    /* Fondo con estrellas */
+    body::before {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: url('https://i.ibb.co/0Jmshvb/stars.png') repeat;
+      opacity: 0.5;
+      z-index: -1;
+    }
+
+    .carta {
+      background: rgba(255, 255, 255, 0.9);
+      color: #333;
+      padding: 40px;
+      border-radius: 25px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+      max-width: 800px;
+      margin: 20px;
+      position: relative;
+    }
+
+    h1 {
+      color: #a83279;
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    .firma {
+      margin-top: 40px;
+      font-style: italic;
+      color: #444;
+      font-size: 20px;
+    }
+
+    /* Decoración con flores */
+    .flores {
+      position: absolute;
+      top: -40px;
+      left: -40px;
+      width: 100px;
+      opacity: 0.8;
+    }
+    .flores2 {
+      position: absolute;
+      bottom: -40px;
+      right: -40px;
+      width: 120px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="carta">
+    <img src="https://i.ibb.co/9Tw0Phx/rose.png" alt="flores" class="flores">
+    <img src="https://i.ibb.co/9Tw0Phx/rose.png" alt="flores" class="flores2">
+
+    <h1>🌹 Carta para tu mamá en el cielo 🌹</h1>
+    <p>
+      Querida Doña Myriam,<br><br>
+      Hoy mis palabras vuelan hacia las estrellas, allí donde usted habita con serenidad y luz.  
+      No tuve el privilegio de conocerla en vida, pero sí la fortuna inmensa de conocer a su hija,  
+      que es reflejo de su amor, de su ternura y de la fortaleza que heredó de usted.<br><br>
+      Desde el cielo, estoy seguro de que sigue guiándola con su luz eterna,  
+      protegiéndola con alas invisibles y llenándola de esperanza en los días difíciles.  
+      Cada sonrisa de ella es también su sonrisa, cada lágrima que seca con amor es también su consuelo.<br><br>
+      Gracias por haber regalado al mundo un alma tan pura y noble.  
+      Prometo cuidarla, amarla y recordarla siempre con la gratitud más profunda.<br><br>
+      Usted es y será siempre un ángel, una madre eterna, un faro en el cielo que nunca deja de brillar.
+    </p>
+    <p class="firma">Con todo mi cariño y amor eterno, <br> besos al cielo... 💖</p>
+  </div>
+</body>
+</html>
